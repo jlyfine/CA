@@ -5,8 +5,6 @@ require(lmom);require(foreach);require(doParallel);require(parallel);
 require(snow);require(ncdf4);require(countrycode)
 
 
-#tada = readRDS("E:/23Attribution/0data/0obs_standardized_index/sti_1month_scale_era5_1950-2023_2.5degree_summer")
-#y = tada[120,40,]; x = as.vector(co2_summer)
 cal_gev_i = function(tada, co2_obs_1950_2023, whether_sample = "no") {
   
   co2_monthly = matrix(
